@@ -1,8 +1,8 @@
 import os
 import time
 
-USERNAME = "250100172"  # 替换为你的真实账号
-PASSWORD = "@Zmd070709"  # 替换为你的真实密码
+USERNAME = ""  # 替换为你的真实账号
+PASSWORD = ""  # 替换为你的真实密码
 URL = "vpn.szpu.edu.cn" 
 
 def auto_login_with_password():
